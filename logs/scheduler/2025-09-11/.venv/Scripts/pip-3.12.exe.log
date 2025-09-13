@@ -1,0 +1,1254 @@
+[2025-09-11T09:44:28.257+0000] {processor.py:161} INFO - Started process (PID=72) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:44:28.373+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:44:28.591+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:44:28.553+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:44:29.062+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:44:29.061+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:44:29.067+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:44:29.451+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 1.930 seconds
+[2025-09-11T09:45:25.082+0000] {processor.py:161} INFO - Started process (PID=142) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:45:25.087+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:45:25.090+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:45:25.090+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:45:25.104+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:45:25.103+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:45:25.105+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:45:25.127+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.055 seconds
+[2025-09-11T09:45:55.223+0000] {processor.py:161} INFO - Started process (PID=202) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:45:55.226+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:45:55.229+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:45:55.228+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:45:55.244+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:45:55.244+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:45:55.248+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:45:55.266+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.050 seconds
+[2025-09-11T09:46:26.231+0000] {processor.py:161} INFO - Started process (PID=265) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:46:26.239+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:46:26.241+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:46:26.241+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:46:26.252+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:46:26.252+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:46:26.252+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:46:26.265+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.040 seconds
+[2025-09-11T09:46:57.142+0000] {processor.py:161} INFO - Started process (PID=328) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:46:57.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:46:57.146+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:46:57.145+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:46:57.158+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:46:57.158+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:46:57.159+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:46:57.171+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.035 seconds
+[2025-09-11T09:47:27.800+0000] {processor.py:161} INFO - Started process (PID=391) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:47:27.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:47:27.808+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:47:27.807+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:47:27.826+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:47:27.826+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:47:27.830+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:47:27.856+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.066 seconds
+[2025-09-11T09:47:58.753+0000] {processor.py:161} INFO - Started process (PID=453) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:47:58.755+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:47:58.761+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:47:58.760+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:47:58.772+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:47:58.771+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:47:58.773+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:47:58.791+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T09:48:29.353+0000] {processor.py:161} INFO - Started process (PID=516) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:48:29.354+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:48:29.356+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:48:29.356+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:48:29.367+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:48:29.367+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:48:29.367+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:48:29.381+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.034 seconds
+[2025-09-11T09:48:59.877+0000] {processor.py:161} INFO - Started process (PID=579) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:48:59.878+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:48:59.880+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:48:59.880+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:48:59.889+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:48:59.888+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:48:59.889+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:48:59.904+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.032 seconds
+[2025-09-11T09:49:30.051+0000] {processor.py:161} INFO - Started process (PID=642) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:49:30.052+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:49:30.054+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:49:30.054+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:49:30.063+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:49:30.063+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:49:30.064+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:49:30.076+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.030 seconds
+[2025-09-11T09:50:01.036+0000] {processor.py:161} INFO - Started process (PID=705) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:50:01.037+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:50:01.039+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:50:01.038+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:50:01.047+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:50:01.047+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:50:01.048+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:50:01.067+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.037 seconds
+[2025-09-11T09:50:31.821+0000] {processor.py:161} INFO - Started process (PID=768) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:50:31.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:50:31.824+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:50:31.824+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:50:31.834+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:50:31.834+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:50:31.835+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:50:31.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.034 seconds
+[2025-09-11T09:51:01.971+0000] {processor.py:161} INFO - Started process (PID=831) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:51:01.972+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:51:01.974+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:51:01.974+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:51:01.984+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:51:01.984+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:51:01.985+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:51:02.011+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.047 seconds
+[2025-09-11T09:51:32.118+0000] {processor.py:161} INFO - Started process (PID=894) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:51:32.119+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:51:32.121+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:51:32.121+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:51:32.130+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:51:32.130+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:51:32.130+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:51:32.143+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.030 seconds
+[2025-09-11T09:52:03.140+0000] {processor.py:161} INFO - Started process (PID=957) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:52:03.141+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:52:03.144+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:52:03.144+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:52:03.154+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:52:03.154+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:52:03.155+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:52:03.170+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.037 seconds
+[2025-09-11T09:52:34.004+0000] {processor.py:161} INFO - Started process (PID=1020) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:52:34.006+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:52:34.010+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:52:34.009+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:52:34.026+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:52:34.026+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:52:34.028+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:52:34.051+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T09:53:04.567+0000] {processor.py:161} INFO - Started process (PID=1083) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:53:04.568+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:53:04.570+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:53:04.569+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:53:04.580+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:53:04.580+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:53:04.582+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:53:04.598+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.037 seconds
+[2025-09-11T09:53:35.484+0000] {processor.py:161} INFO - Started process (PID=1145) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:53:35.485+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:53:35.487+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:53:35.487+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:53:35.499+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:53:35.499+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:53:35.500+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:53:35.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.041 seconds
+[2025-09-11T09:54:05.831+0000] {processor.py:161} INFO - Started process (PID=1202) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:54:05.832+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:54:05.835+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:54:05.834+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:54:05.851+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:54:05.851+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:54:05.852+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:54:05.871+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T09:54:36.129+0000] {processor.py:161} INFO - Started process (PID=1261) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:54:36.130+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:54:36.133+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:54:36.133+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:54:36.148+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:54:36.148+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:54:36.149+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:54:36.166+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.043 seconds
+[2025-09-11T09:55:49.495+0000] {processor.py:161} INFO - Started process (PID=1294) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:55:49.504+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:55:49.520+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:55:49.519+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:55:49.572+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:55:49.571+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:55:49.574+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:55:49.654+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.193 seconds
+[2025-09-11T09:56:19.821+0000] {processor.py:161} INFO - Started process (PID=1356) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:56:19.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:56:19.825+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:56:19.824+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:56:19.835+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:56:19.835+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:56:19.836+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:56:19.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.034 seconds
+[2025-09-11T09:56:50.014+0000] {processor.py:161} INFO - Started process (PID=1419) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:56:50.015+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:56:50.017+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:56:50.017+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:56:50.027+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:56:50.027+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:56:50.028+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:56:50.041+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.034 seconds
+[2025-09-11T09:57:20.252+0000] {processor.py:161} INFO - Started process (PID=1482) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:57:20.253+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:57:20.254+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:57:20.254+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:57:20.263+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:57:20.263+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:57:20.264+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:57:20.277+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.031 seconds
+[2025-09-11T09:57:50.756+0000] {processor.py:161} INFO - Started process (PID=1545) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:57:50.757+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:57:50.759+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:57:50.759+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:57:50.769+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:57:50.769+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:57:50.770+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:57:50.782+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.033 seconds
+[2025-09-11T09:58:20.971+0000] {processor.py:161} INFO - Started process (PID=1608) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:58:20.972+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:58:20.974+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:58:20.974+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:58:20.982+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:58:20.982+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:58:20.983+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:58:20.996+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.031 seconds
+[2025-09-11T09:58:54.503+0000] {processor.py:161} INFO - Started process (PID=1669) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:58:54.504+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:58:54.506+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:58:54.506+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:58:54.517+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:58:54.517+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:58:54.518+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:58:54.534+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.039 seconds
+[2025-09-11T09:59:24.866+0000] {processor.py:161} INFO - Started process (PID=1731) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:59:24.868+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:59:24.871+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:59:24.871+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:59:24.886+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:59:24.886+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:59:24.887+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:59:24.903+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T09:59:55.163+0000] {processor.py:161} INFO - Started process (PID=1794) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:59:55.165+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T09:59:55.168+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:59:55.168+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:59:55.180+0000] {logging_mixin.py:188} INFO - [2025-09-11T09:59:55.179+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T09:59:55.180+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T09:59:55.199+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.048 seconds
+[2025-09-11T10:00:25.572+0000] {processor.py:161} INFO - Started process (PID=1857) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:00:25.574+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T10:00:25.576+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:00:25.576+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:00:25.586+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:00:25.585+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T10:00:25.587+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:00:25.603+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.038 seconds
+[2025-09-11T10:00:56.138+0000] {processor.py:161} INFO - Started process (PID=1921) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:00:56.139+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T10:00:56.142+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:00:56.141+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:00:56.155+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:00:56.155+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T10:00:56.160+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:00:56.178+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.050 seconds
+[2025-09-11T10:01:26.336+0000] {processor.py:161} INFO - Started process (PID=1984) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:01:26.337+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T10:01:26.339+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:01:26.338+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:01:26.347+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:01:26.347+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T10:01:26.348+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:01:26.366+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.037 seconds
+[2025-09-11T10:01:56.782+0000] {processor.py:161} INFO - Started process (PID=2047) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:01:56.787+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T10:01:56.799+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:01:56.799+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:01:56.817+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:01:56.817+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T10:01:56.819+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:01:56.838+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.067 seconds
+[2025-09-11T10:02:26.944+0000] {processor.py:161} INFO - Started process (PID=2110) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:02:26.945+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T10:02:26.947+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:02:26.947+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:02:26.955+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:02:26.955+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T10:02:26.956+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:02:26.969+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.032 seconds
+[2025-09-11T10:02:57.331+0000] {processor.py:161} INFO - Started process (PID=2173) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:02:57.332+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T10:02:57.344+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:02:57.344+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:02:57.360+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:02:57.359+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T10:02:57.361+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:02:57.376+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.050 seconds
+[2025-09-11T10:03:27.620+0000] {processor.py:161} INFO - Started process (PID=2236) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:03:27.621+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T10:03:27.623+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:03:27.623+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:03:27.631+0000] {logging_mixin.py:188} INFO - [2025-09-11T10:03:27.631+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T10:03:27.632+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T10:03:27.644+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.030 seconds
+[2025-09-11T13:22:43.013+0000] {processor.py:161} INFO - Started process (PID=2304) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:22:43.016+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:22:43.018+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:22:43.017+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:22:43.045+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:22:43.044+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:22:43.047+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:22:43.072+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.077 seconds
+[2025-09-11T13:23:13.306+0000] {processor.py:161} INFO - Started process (PID=2367) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:23:13.307+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:23:13.309+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:23:13.308+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:23:13.328+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:23:13.328+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:23:13.329+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:23:13.346+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T13:23:43.596+0000] {processor.py:161} INFO - Started process (PID=2430) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:23:43.598+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:23:43.600+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:23:43.599+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:23:43.619+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:23:43.619+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:23:43.621+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:23:43.640+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.057 seconds
+[2025-09-11T13:24:14.117+0000] {processor.py:161} INFO - Started process (PID=2494) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:24:14.119+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:24:14.120+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:24:14.120+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:24:14.137+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:24:14.136+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:24:14.138+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:24:14.157+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.051 seconds
+[2025-09-11T13:24:44.710+0000] {processor.py:161} INFO - Started process (PID=2557) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:24:44.711+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:24:44.713+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:24:44.713+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:24:44.732+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:24:44.732+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:24:44.733+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:24:44.751+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T13:25:15.050+0000] {processor.py:161} INFO - Started process (PID=2620) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:25:15.053+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:25:15.055+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:25:15.055+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:25:15.075+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:25:15.074+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:25:15.077+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:25:15.104+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.070 seconds
+[2025-09-11T13:25:45.505+0000] {processor.py:161} INFO - Started process (PID=2683) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:25:45.508+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:25:45.511+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:25:45.510+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:25:45.532+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:25:45.532+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:25:45.534+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:25:45.561+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.068 seconds
+[2025-09-11T13:26:15.691+0000] {processor.py:161} INFO - Started process (PID=2746) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:26:15.692+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:26:15.694+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:26:15.693+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:26:15.708+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:26:15.708+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:26:15.710+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:26:15.733+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.050 seconds
+[2025-09-11T13:26:46.070+0000] {processor.py:161} INFO - Started process (PID=2809) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:26:46.073+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:26:46.075+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:26:46.074+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:26:46.098+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:26:46.098+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:26:46.099+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:26:46.118+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.060 seconds
+[2025-09-11T13:27:18.629+0000] {processor.py:161} INFO - Started process (PID=2872) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:27:18.634+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:27:18.637+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:27:18.636+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:27:18.689+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:27:18.689+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:27:18.694+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:27:18.753+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.159 seconds
+[2025-09-11T13:27:49.821+0000] {processor.py:161} INFO - Started process (PID=2897) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:27:49.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:27:49.824+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:27:49.823+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:27:49.840+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:27:49.839+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:27:49.841+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:27:49.862+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.051 seconds
+[2025-09-11T13:28:20.298+0000] {processor.py:161} INFO - Started process (PID=2961) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:28:20.299+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:28:20.301+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:28:20.300+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:28:20.313+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:28:20.313+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:28:20.315+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:28:20.334+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T13:28:50.825+0000] {processor.py:161} INFO - Started process (PID=3024) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:28:50.827+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:28:50.829+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:28:50.828+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:28:50.849+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:28:50.849+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:28:50.851+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:28:50.877+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.065 seconds
+[2025-09-11T13:29:21.446+0000] {processor.py:161} INFO - Started process (PID=3087) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:29:21.447+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:29:21.449+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:29:21.449+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:29:21.466+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:29:21.465+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:29:21.467+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:29:21.487+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.051 seconds
+[2025-09-11T13:29:51.793+0000] {processor.py:161} INFO - Started process (PID=3145) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:29:51.795+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:29:51.797+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:29:51.797+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:29:51.821+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:29:51.820+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:29:51.823+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:29:51.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.065 seconds
+[2025-09-11T13:30:22.239+0000] {processor.py:161} INFO - Started process (PID=3208) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:30:22.241+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:30:22.244+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:30:22.243+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:30:22.260+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:30:22.260+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:30:22.262+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:30:22.284+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.057 seconds
+[2025-09-11T13:30:52.768+0000] {processor.py:161} INFO - Started process (PID=3271) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:30:52.769+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:30:52.771+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:30:52.770+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:30:52.787+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:30:52.786+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:30:52.788+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:30:52.806+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T13:31:23.360+0000] {processor.py:161} INFO - Started process (PID=3334) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:31:23.362+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:31:23.363+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:31:23.363+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:31:23.377+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:31:23.377+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:31:23.378+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:31:23.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.042 seconds
+[2025-09-11T13:31:53.773+0000] {processor.py:161} INFO - Started process (PID=3397) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:31:53.775+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:31:53.776+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:31:53.776+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:31:53.793+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:31:53.792+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:31:53.794+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:31:53.819+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.057 seconds
+[2025-09-11T13:32:24.303+0000] {processor.py:161} INFO - Started process (PID=3459) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:32:24.305+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:32:24.310+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:32:24.308+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:32:24.352+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:32:24.351+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:32:24.353+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:32:24.387+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.094 seconds
+[2025-09-11T13:32:54.843+0000] {processor.py:161} INFO - Started process (PID=3522) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:32:54.845+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:32:54.847+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:32:54.846+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:32:54.863+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:32:54.862+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:32:54.864+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:32:54.884+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.054 seconds
+[2025-09-11T13:33:25.709+0000] {processor.py:161} INFO - Started process (PID=3585) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:33:25.711+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:33:25.712+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:33:25.712+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:33:25.740+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:33:25.740+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:33:25.742+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:33:25.769+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.068 seconds
+[2025-09-11T13:33:55.949+0000] {processor.py:161} INFO - Started process (PID=3648) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:33:55.951+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:33:55.952+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:33:55.952+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:33:55.970+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:33:55.969+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:33:55.971+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:33:55.988+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T13:34:26.282+0000] {processor.py:161} INFO - Started process (PID=3711) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:34:26.284+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:34:26.285+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:34:26.284+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:34:26.302+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:34:26.302+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:34:26.305+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:34:26.337+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.064 seconds
+[2025-09-11T13:34:56.964+0000] {processor.py:161} INFO - Started process (PID=3774) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:34:56.966+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:34:56.967+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:34:56.967+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:34:56.983+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:34:56.982+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:34:56.984+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:34:57.003+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T13:35:27.600+0000] {processor.py:161} INFO - Started process (PID=3837) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:35:27.603+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:35:27.605+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:35:27.604+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:35:27.621+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:35:27.621+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:35:27.623+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:35:27.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.070 seconds
+[2025-09-11T13:35:58.120+0000] {processor.py:161} INFO - Started process (PID=3899) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:35:58.122+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:35:58.123+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:35:58.123+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:35:58.141+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:35:58.141+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:35:58.143+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:35:58.167+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.059 seconds
+[2025-09-11T13:36:28.325+0000] {processor.py:161} INFO - Started process (PID=3962) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:36:28.327+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:36:28.329+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:36:28.328+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:36:28.346+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:36:28.346+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:36:28.348+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:36:28.370+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.057 seconds
+[2025-09-11T13:36:58.513+0000] {processor.py:161} INFO - Started process (PID=4025) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:36:58.515+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:36:58.516+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:36:58.516+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:36:58.534+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:36:58.534+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:36:58.536+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:36:58.554+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.050 seconds
+[2025-09-11T13:37:39.031+0000] {processor.py:161} INFO - Started process (PID=4092) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:37:39.033+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:37:39.035+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:37:39.034+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:37:39.065+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:37:39.064+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:37:39.067+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:37:39.089+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.067 seconds
+[2025-09-11T13:38:09.702+0000] {processor.py:161} INFO - Started process (PID=4155) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:38:09.703+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:38:09.705+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:38:09.704+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:38:09.724+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:38:09.723+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:38:09.726+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:38:09.756+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.063 seconds
+[2025-09-11T13:38:40.117+0000] {processor.py:161} INFO - Started process (PID=4218) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:38:40.119+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:38:40.121+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:38:40.120+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:38:40.140+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:38:40.139+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:38:40.141+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:38:40.168+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.059 seconds
+[2025-09-11T13:39:10.596+0000] {processor.py:161} INFO - Started process (PID=4281) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:39:10.597+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:39:10.599+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:39:10.599+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:39:10.612+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:39:10.612+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:39:10.614+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:39:10.634+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T13:39:41.094+0000] {processor.py:161} INFO - Started process (PID=4344) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:39:41.096+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:39:41.097+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:39:41.097+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:39:41.114+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:39:41.114+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:39:41.115+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:39:41.140+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T13:40:11.709+0000] {processor.py:161} INFO - Started process (PID=4407) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:40:11.711+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:40:11.712+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:40:11.712+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:40:11.729+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:40:11.728+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:40:11.730+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:40:11.747+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.045 seconds
+[2025-09-11T13:40:41.879+0000] {processor.py:161} INFO - Started process (PID=4470) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:40:41.881+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:40:41.882+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:40:41.881+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:40:41.902+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:40:41.902+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:40:41.904+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:40:41.931+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T13:41:12.374+0000] {processor.py:161} INFO - Started process (PID=4533) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:41:12.375+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:41:12.377+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:41:12.377+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:41:12.394+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:41:12.393+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:41:12.395+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:41:12.415+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T13:41:43.147+0000] {processor.py:161} INFO - Started process (PID=4596) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:41:43.149+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:41:43.150+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:41:43.150+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:41:43.170+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:41:43.170+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:41:43.172+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:41:43.192+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T13:42:13.701+0000] {processor.py:161} INFO - Started process (PID=4659) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:42:13.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:42:13.704+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:42:13.703+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:42:13.722+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:42:13.722+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:42:13.724+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:42:13.748+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.054 seconds
+[2025-09-11T13:42:44.324+0000] {processor.py:161} INFO - Started process (PID=4722) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:42:44.326+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:42:44.329+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:42:44.328+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:42:44.350+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:42:44.350+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:42:44.352+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:42:44.378+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.066 seconds
+[2025-09-11T13:43:15.344+0000] {processor.py:161} INFO - Started process (PID=4785) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:43:15.346+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:43:15.347+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:43:15.347+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:43:15.367+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:43:15.366+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:43:15.369+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:43:15.392+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.059 seconds
+[2025-09-11T13:43:45.616+0000] {processor.py:161} INFO - Started process (PID=4848) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:43:45.617+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:43:45.619+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:43:45.618+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:43:45.638+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:43:45.638+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:43:45.640+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:43:45.668+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.059 seconds
+[2025-09-11T13:44:16.615+0000] {processor.py:161} INFO - Started process (PID=4911) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:44:16.616+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:44:16.618+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:44:16.617+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:44:16.635+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:44:16.635+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:44:16.636+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:44:16.654+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.047 seconds
+[2025-09-11T13:44:47.671+0000] {processor.py:161} INFO - Started process (PID=4974) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:44:47.673+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:44:47.676+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:44:47.675+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:44:47.703+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:44:47.703+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:44:47.705+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:44:47.729+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.071 seconds
+[2025-09-11T13:45:18.797+0000] {processor.py:161} INFO - Started process (PID=5037) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:45:18.799+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:45:18.800+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:45:18.800+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:45:18.816+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:45:18.816+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:45:18.817+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:45:18.840+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T13:45:48.947+0000] {processor.py:161} INFO - Started process (PID=5100) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:45:48.949+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:45:48.950+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:45:48.949+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:45:48.963+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:45:48.963+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:45:48.965+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:45:48.986+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T13:46:19.784+0000] {processor.py:161} INFO - Started process (PID=5163) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:46:19.786+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:46:19.790+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:46:19.789+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:46:19.806+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:46:19.806+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:46:19.808+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:46:19.825+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.050 seconds
+[2025-09-11T13:46:50.358+0000] {processor.py:161} INFO - Started process (PID=5226) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:46:50.360+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:46:50.362+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:46:50.362+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:46:50.377+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:46:50.377+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:46:50.379+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:46:50.396+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T13:47:20.675+0000] {processor.py:161} INFO - Started process (PID=5289) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:47:20.687+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:47:20.693+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:47:20.693+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:47:21.086+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:47:21.085+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:47:21.108+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:47:21.153+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.499 seconds
+[2025-09-11T13:47:51.787+0000] {processor.py:161} INFO - Started process (PID=5352) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:47:51.788+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:47:51.790+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:47:51.789+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:47:51.800+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:47:51.799+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:47:51.801+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:47:51.826+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.051 seconds
+[2025-09-11T13:48:22.590+0000] {processor.py:161} INFO - Started process (PID=5415) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:48:22.592+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:48:22.594+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:48:22.593+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:48:22.611+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:48:22.610+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:48:22.612+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:48:22.632+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T13:48:53.132+0000] {processor.py:161} INFO - Started process (PID=5478) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:48:53.134+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:48:53.135+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:48:53.135+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:48:53.161+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:48:53.160+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:48:53.162+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:48:53.186+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T13:49:23.529+0000] {processor.py:161} INFO - Started process (PID=5541) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:49:23.531+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:49:23.533+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:49:23.532+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:49:23.550+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:49:23.550+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:49:23.552+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:49:23.568+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T13:49:54.017+0000] {processor.py:161} INFO - Started process (PID=5605) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:49:54.019+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:49:54.021+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:49:54.020+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:49:54.037+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:49:54.036+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:49:54.039+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:49:54.060+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T13:50:24.454+0000] {processor.py:161} INFO - Started process (PID=5668) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:50:24.463+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:50:24.467+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:50:24.466+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:50:24.503+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:50:24.502+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:50:24.525+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:50:24.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.168 seconds
+[2025-09-11T13:50:54.848+0000] {processor.py:161} INFO - Started process (PID=5731) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:50:54.852+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:50:54.854+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:50:54.854+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:50:54.879+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:50:54.878+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:50:54.881+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:50:54.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.075 seconds
+[2025-09-11T13:51:25.147+0000] {processor.py:161} INFO - Started process (PID=5794) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:51:25.150+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:51:25.152+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:51:25.151+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:51:25.175+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:51:25.174+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:51:25.176+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:51:25.208+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.078 seconds
+[2025-09-11T13:51:55.663+0000] {processor.py:161} INFO - Started process (PID=5857) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:51:55.665+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:51:55.669+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:51:55.669+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:51:55.688+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:51:55.688+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:51:55.690+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:51:55.728+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.076 seconds
+[2025-09-11T13:52:45.074+0000] {processor.py:161} INFO - Started process (PID=5926) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:52:45.075+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:52:45.077+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:52:45.076+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:52:45.094+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:52:45.094+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:52:45.096+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:52:45.113+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.047 seconds
+[2025-09-11T13:53:15.908+0000] {processor.py:161} INFO - Started process (PID=5989) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:53:15.911+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:53:15.914+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:53:15.913+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:53:15.930+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:53:15.930+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:53:15.932+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:53:15.952+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.060 seconds
+[2025-09-11T13:53:46.670+0000] {processor.py:161} INFO - Started process (PID=6052) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:53:46.672+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:53:46.674+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:53:46.673+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:53:46.690+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:53:46.690+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:53:46.703+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:53:46.728+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.066 seconds
+[2025-09-11T13:54:17.343+0000] {processor.py:161} INFO - Started process (PID=6115) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:54:17.345+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:54:17.347+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:54:17.347+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:54:17.369+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:54:17.369+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:54:17.371+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:54:17.389+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T13:54:47.854+0000] {processor.py:161} INFO - Started process (PID=6177) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:54:47.856+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:54:47.857+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:54:47.857+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:54:47.903+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:54:47.902+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:54:47.905+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:54:47.931+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.090 seconds
+[2025-09-11T13:55:18.204+0000] {processor.py:161} INFO - Started process (PID=6240) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:55:18.206+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:55:18.208+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:55:18.208+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:55:18.237+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:55:18.237+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:55:18.240+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:55:18.270+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.083 seconds
+[2025-09-11T13:55:49.138+0000] {processor.py:161} INFO - Started process (PID=6304) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:55:49.140+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:55:49.141+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:55:49.141+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:55:49.160+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:55:49.160+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:55:49.161+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:55:49.184+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.055 seconds
+[2025-09-11T13:56:19.378+0000] {processor.py:161} INFO - Started process (PID=6367) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:56:19.379+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:56:19.381+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:56:19.380+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:56:19.395+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:56:19.395+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:56:19.397+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:56:19.417+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T13:56:49.678+0000] {processor.py:161} INFO - Started process (PID=6430) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:56:49.680+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:56:49.683+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:56:49.682+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:56:49.702+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:56:49.701+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:56:49.704+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:56:49.737+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.083 seconds
+[2025-09-11T13:57:20.008+0000] {processor.py:161} INFO - Started process (PID=6493) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:57:20.010+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:57:20.012+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:57:20.012+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:57:20.030+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:57:20.029+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:57:20.031+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:57:20.053+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.063 seconds
+[2025-09-11T13:57:50.163+0000] {processor.py:161} INFO - Started process (PID=6556) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:57:50.164+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:57:50.166+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:57:50.165+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:57:50.189+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:57:50.189+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:57:50.191+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:57:50.217+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.064 seconds
+[2025-09-11T13:58:20.780+0000] {processor.py:161} INFO - Started process (PID=6598) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:58:20.782+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:58:20.785+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:58:20.784+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:58:20.814+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:58:20.813+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:58:20.815+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:58:20.852+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.086 seconds
+[2025-09-11T13:58:51.224+0000] {processor.py:161} INFO - Started process (PID=6661) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:58:51.232+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:58:51.233+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:58:51.233+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:58:51.253+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:58:51.252+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:58:51.259+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:58:51.285+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.071 seconds
+[2025-09-11T13:59:21.709+0000] {processor.py:161} INFO - Started process (PID=6725) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:59:21.720+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:59:21.721+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:59:21.721+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:59:21.739+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:59:21.738+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:59:21.740+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:59:21.759+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T13:59:51.916+0000] {processor.py:161} INFO - Started process (PID=6788) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:59:51.917+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T13:59:51.919+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:59:51.919+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:59:51.943+0000] {logging_mixin.py:188} INFO - [2025-09-11T13:59:51.943+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T13:59:51.945+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T13:59:51.972+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.066 seconds
+[2025-09-11T14:00:22.358+0000] {processor.py:161} INFO - Started process (PID=6849) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:00:22.359+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:00:22.361+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:00:22.360+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:00:22.379+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:00:22.379+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:00:22.381+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:00:22.399+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T14:00:53.132+0000] {processor.py:161} INFO - Started process (PID=6911) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:00:53.134+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:00:53.135+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:00:53.135+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:00:53.157+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:00:53.157+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:00:53.159+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:00:53.184+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.063 seconds
+[2025-09-11T14:01:24.117+0000] {processor.py:161} INFO - Started process (PID=6972) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:01:24.118+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:01:24.120+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:01:24.119+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:01:24.136+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:01:24.135+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:01:24.138+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:01:24.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T14:01:54.551+0000] {processor.py:161} INFO - Started process (PID=7036) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:01:54.552+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:01:54.554+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:01:54.553+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:01:54.568+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:01:54.568+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:01:54.571+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:01:54.591+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T14:02:25.045+0000] {processor.py:161} INFO - Started process (PID=7099) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:02:25.046+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:02:25.048+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:02:25.048+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:02:25.066+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:02:25.066+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:02:25.068+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:02:25.090+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.055 seconds
+[2025-09-11T14:02:55.590+0000] {processor.py:161} INFO - Started process (PID=7162) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:02:55.592+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:02:55.594+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:02:55.594+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:02:55.612+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:02:55.612+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:02:55.614+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:02:55.640+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T14:03:25.804+0000] {processor.py:161} INFO - Started process (PID=7222) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:03:25.805+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:03:25.806+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:03:25.806+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:03:25.835+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:03:25.835+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:03:25.836+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:03:25.858+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.064 seconds
+[2025-09-11T14:03:56.386+0000] {processor.py:161} INFO - Started process (PID=7285) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:03:56.389+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:03:56.391+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:03:56.390+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:03:56.421+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:03:56.421+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:03:56.423+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:03:56.450+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.079 seconds
+[2025-09-11T14:04:26.553+0000] {processor.py:161} INFO - Started process (PID=7347) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:04:26.554+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:04:26.556+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:04:26.555+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:04:26.571+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:04:26.570+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:04:26.572+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:04:26.592+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T14:04:56.856+0000] {processor.py:161} INFO - Started process (PID=7409) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:04:56.858+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:04:56.861+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:04:56.860+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:04:56.883+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:04:56.882+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:04:56.884+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:04:56.905+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.061 seconds
+[2025-09-11T14:05:27.308+0000] {processor.py:161} INFO - Started process (PID=7471) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:05:27.310+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:05:27.312+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:05:27.311+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:05:27.328+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:05:27.328+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:05:27.330+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:05:27.354+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.061 seconds
+[2025-09-11T14:05:57.679+0000] {processor.py:161} INFO - Started process (PID=7533) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:05:57.686+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:05:57.689+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:05:57.687+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:05:57.711+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:05:57.711+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:05:57.713+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:05:57.732+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.067 seconds
+[2025-09-11T14:06:27.917+0000] {processor.py:161} INFO - Started process (PID=7597) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:06:27.919+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:06:27.921+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:06:27.920+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:06:27.939+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:06:27.939+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:06:27.941+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:06:27.961+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T14:06:58.163+0000] {processor.py:161} INFO - Started process (PID=7657) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:06:58.165+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:06:58.166+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:06:58.166+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:06:58.185+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:06:58.185+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:06:58.187+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:06:58.207+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.057 seconds
+[2025-09-11T14:07:51.781+0000] {processor.py:161} INFO - Started process (PID=7721) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:07:51.783+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:07:51.785+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:07:51.784+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:07:51.801+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:07:51.801+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:07:51.802+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:07:51.819+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.050 seconds
+[2025-09-11T14:08:22.465+0000] {processor.py:161} INFO - Started process (PID=7784) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:08:22.467+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:08:22.469+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:08:22.468+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:08:22.491+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:08:22.491+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:08:22.494+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:08:22.515+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T14:08:52.765+0000] {processor.py:161} INFO - Started process (PID=7847) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:08:52.767+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:08:52.768+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:08:52.768+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:08:52.781+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:08:52.780+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:08:52.782+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:08:52.804+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T14:09:23.295+0000] {processor.py:161} INFO - Started process (PID=7910) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:09:23.299+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:09:23.300+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:09:23.300+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:09:23.318+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:09:23.317+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:09:23.320+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:09:23.343+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.058 seconds
+[2025-09-11T14:09:53.784+0000] {processor.py:161} INFO - Started process (PID=7973) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:09:53.786+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:09:53.788+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:09:53.787+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:09:53.807+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:09:53.806+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:09:53.808+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:09:53.835+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T14:10:24.528+0000] {processor.py:161} INFO - Started process (PID=8036) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:10:24.530+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:10:24.532+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:10:24.531+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:10:24.548+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:10:24.548+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:10:24.549+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:10:24.575+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.059 seconds
+[2025-09-11T14:10:54.901+0000] {processor.py:161} INFO - Started process (PID=8099) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:10:54.902+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:10:54.904+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:10:54.904+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:10:54.925+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:10:54.925+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:10:54.928+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:10:54.963+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.071 seconds
+[2025-09-11T14:11:25.553+0000] {processor.py:161} INFO - Started process (PID=8162) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:11:25.555+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:11:25.557+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:11:25.557+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:11:25.585+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:11:25.585+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:11:25.588+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:11:25.629+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.087 seconds
+[2025-09-11T14:11:55.829+0000] {processor.py:161} INFO - Started process (PID=8225) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:11:55.831+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:11:55.833+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:11:55.832+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:11:55.849+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:11:55.848+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:11:55.850+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:11:55.868+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T14:12:26.391+0000] {processor.py:161} INFO - Started process (PID=8288) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:12:26.393+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:12:26.394+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:12:26.394+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:12:26.413+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:12:26.412+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:12:26.414+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:12:26.435+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.058 seconds
+[2025-09-11T14:12:56.823+0000] {processor.py:161} INFO - Started process (PID=8351) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:12:56.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:12:56.825+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:12:56.825+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:12:56.842+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:12:56.842+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:12:56.844+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:12:56.906+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.091 seconds
+[2025-09-11T14:13:27.551+0000] {processor.py:161} INFO - Started process (PID=8414) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:13:27.553+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:13:27.555+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:13:27.554+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:13:27.581+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:13:27.580+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:13:27.583+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:13:27.603+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T14:13:57.863+0000] {processor.py:161} INFO - Started process (PID=8477) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:13:57.866+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:13:57.868+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:13:57.867+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:13:57.897+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:13:57.897+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:13:57.900+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:13:57.939+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.090 seconds
+[2025-09-11T14:14:28.188+0000] {processor.py:161} INFO - Started process (PID=8540) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:14:28.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:14:28.191+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:14:28.190+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:14:28.204+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:14:28.204+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:14:28.206+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:14:28.229+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.051 seconds
+[2025-09-11T14:14:58.603+0000] {processor.py:161} INFO - Started process (PID=8603) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:14:58.605+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:14:58.607+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:14:58.606+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:14:58.654+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:14:58.653+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:14:58.657+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:14:58.684+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.090 seconds
+[2025-09-11T14:15:29.938+0000] {processor.py:161} INFO - Started process (PID=8664) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:15:29.963+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:15:29.967+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:15:29.967+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:15:30.051+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:15:30.050+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:15:30.053+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:15:30.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.159 seconds
+[2025-09-11T14:16:00.178+0000] {processor.py:161} INFO - Started process (PID=8727) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:16:00.179+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:16:00.180+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:16:00.180+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:16:00.196+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:16:00.196+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:16:00.198+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:16:00.214+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.044 seconds
+[2025-09-11T14:16:31.210+0000] {processor.py:161} INFO - Started process (PID=8785) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:16:31.212+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:16:31.213+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:16:31.213+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:16:31.231+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:16:31.230+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:16:31.233+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:16:31.261+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.065 seconds
+[2025-09-11T14:17:01.683+0000] {processor.py:161} INFO - Started process (PID=8847) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:17:01.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:17:01.687+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:17:01.686+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:17:01.704+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:17:01.703+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:17:01.705+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:17:01.727+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T14:17:42.367+0000] {processor.py:161} INFO - Started process (PID=8884) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:17:42.369+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:17:42.370+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:17:42.370+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:17:42.390+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:17:42.390+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:17:42.392+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:17:42.413+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.058 seconds
+[2025-09-11T14:18:13.068+0000] {processor.py:161} INFO - Started process (PID=8947) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:18:13.070+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:18:13.072+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:18:13.071+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:18:13.085+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:18:13.084+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:18:13.086+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:18:13.103+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.045 seconds
+[2025-09-11T14:18:43.935+0000] {processor.py:161} INFO - Started process (PID=9010) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:18:43.936+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:18:43.938+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:18:43.937+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:18:43.953+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:18:43.952+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:18:43.954+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:18:43.974+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T14:19:14.391+0000] {processor.py:161} INFO - Started process (PID=9073) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:19:14.393+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:19:14.394+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:19:14.394+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:19:14.411+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:19:14.411+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:19:14.413+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:19:14.437+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.054 seconds
+[2025-09-11T14:19:44.700+0000] {processor.py:161} INFO - Started process (PID=9136) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:19:44.717+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:19:44.720+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:19:44.719+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:19:44.761+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:19:44.761+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:19:44.763+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:19:44.802+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.125 seconds
+[2025-09-11T14:20:15.165+0000] {processor.py:161} INFO - Started process (PID=9198) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:20:15.167+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:20:15.170+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:20:15.169+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:20:15.192+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:20:15.191+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:20:15.194+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:20:15.215+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.068 seconds
+[2025-09-11T14:20:45.682+0000] {processor.py:161} INFO - Started process (PID=9261) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:20:45.684+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:20:45.687+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:20:45.685+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:20:45.704+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:20:45.704+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:20:45.706+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:20:45.723+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.053 seconds
+[2025-09-11T14:21:16.065+0000] {processor.py:161} INFO - Started process (PID=9324) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:21:16.067+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:21:16.069+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:21:16.068+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:21:16.088+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:21:16.088+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:21:16.090+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:21:16.123+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.067 seconds
+[2025-09-11T14:21:46.312+0000] {processor.py:161} INFO - Started process (PID=9387) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:21:46.313+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:21:46.315+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:21:46.314+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:21:46.335+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:21:46.334+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:21:46.336+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:21:46.355+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.054 seconds
+[2025-09-11T14:22:16.590+0000] {processor.py:161} INFO - Started process (PID=9450) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:22:16.592+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:22:16.594+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:22:16.593+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:22:16.609+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:22:16.609+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:22:16.611+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:22:16.633+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.058 seconds
+[2025-09-11T14:22:50.533+0000] {processor.py:161} INFO - Started process (PID=9519) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:22:50.536+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:22:50.551+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:22:50.538+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:22:50.686+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:22:50.685+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:22:50.695+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:22:50.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.242 seconds
+[2025-09-11T14:23:20.893+0000] {processor.py:161} INFO - Started process (PID=9582) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:23:20.895+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:23:20.897+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:23:20.896+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:23:20.912+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:23:20.912+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:23:20.913+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:23:20.935+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T14:23:51.402+0000] {processor.py:161} INFO - Started process (PID=9645) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:23:51.404+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:23:51.405+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:23:51.405+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:23:51.419+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:23:51.419+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:23:51.420+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:23:51.438+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T14:24:23.791+0000] {processor.py:161} INFO - Started process (PID=9705) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:24:23.795+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:24:23.798+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:24:23.797+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:24:24.151+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:24:24.150+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:24:24.173+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:24:24.237+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.466 seconds
+[2025-09-11T14:25:02.385+0000] {processor.py:161} INFO - Started process (PID=9758) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:25:02.392+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:25:02.400+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:25:02.398+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:25:02.947+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:25:02.947+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:25:02.968+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:25:03.085+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.725 seconds
+[2025-09-11T14:26:29.653+0000] {processor.py:161} INFO - Started process (PID=9791) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:26:29.671+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:26:29.679+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:26:29.678+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:26:30.039+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:26:30.026+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:26:30.081+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:26:30.332+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.750 seconds
+[2025-09-11T14:27:01.122+0000] {processor.py:161} INFO - Started process (PID=9854) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:27:01.138+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:27:01.145+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:27:01.142+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:27:01.184+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:27:01.184+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:27:01.189+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:27:01.220+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.243 seconds
+[2025-09-11T14:27:55.621+0000] {processor.py:161} INFO - Started process (PID=9920) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:27:55.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:27:55.694+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:27:55.693+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:27:55.723+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:27:55.722+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:27:55.725+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:27:55.757+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.147 seconds
+[2025-09-11T14:28:26.416+0000] {processor.py:161} INFO - Started process (PID=9983) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:28:26.418+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:28:26.420+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:28:26.419+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:28:26.438+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:28:26.438+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:28:26.440+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:28:26.468+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T14:28:56.996+0000] {processor.py:161} INFO - Started process (PID=10046) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:28:56.998+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:28:57.000+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:28:56.999+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:28:57.020+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:28:57.020+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:28:57.024+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:28:57.054+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.067 seconds
+[2025-09-11T14:29:27.976+0000] {processor.py:161} INFO - Started process (PID=10109) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:29:27.978+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:29:27.980+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:29:27.979+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:29:28.006+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:29:28.006+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:29:28.008+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:29:28.032+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.065 seconds
+[2025-09-11T14:29:59.009+0000] {processor.py:161} INFO - Started process (PID=10172) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:29:59.016+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:29:59.018+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:29:59.017+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:29:59.038+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:29:59.038+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:29:59.040+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:29:59.063+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.065 seconds
+[2025-09-11T14:30:29.578+0000] {processor.py:161} INFO - Started process (PID=10235) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:30:29.580+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:30:29.582+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:30:29.581+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:30:29.601+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:30:29.601+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:30:29.603+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:30:29.626+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T14:30:59.967+0000] {processor.py:161} INFO - Started process (PID=10298) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:30:59.969+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:30:59.970+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:30:59.970+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:30:59.995+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:30:59.994+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:31:00.002+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:31:00.041+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.084 seconds
+[2025-09-11T14:31:30.736+0000] {processor.py:161} INFO - Started process (PID=10361) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:31:30.738+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:31:30.739+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:31:30.739+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:31:30.755+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:31:30.754+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:31:30.757+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:31:30.775+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T14:32:01.582+0000] {processor.py:161} INFO - Started process (PID=10424) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:32:01.584+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:32:01.585+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:32:01.585+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:32:01.602+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:32:01.602+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:32:01.604+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:32:01.622+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.058 seconds
+[2025-09-11T14:32:45.971+0000] {processor.py:161} INFO - Started process (PID=10493) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:32:46.022+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:32:46.026+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:32:46.025+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:32:46.057+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:32:46.056+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:32:46.060+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:32:46.104+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.142 seconds
+[2025-09-11T14:33:16.665+0000] {processor.py:161} INFO - Started process (PID=10557) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:33:16.672+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:33:16.674+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:33:16.673+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:33:16.691+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:33:16.691+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:33:16.693+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:33:16.717+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.066 seconds
+[2025-09-11T14:33:47.050+0000] {processor.py:161} INFO - Started process (PID=10620) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:33:47.051+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:33:47.053+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:33:47.052+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:33:47.069+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:33:47.069+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:33:47.071+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:33:47.098+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.055 seconds
+[2025-09-11T14:34:17.705+0000] {processor.py:161} INFO - Started process (PID=10683) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:34:17.709+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:34:17.712+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:34:17.711+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:34:17.740+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:34:17.739+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:34:17.741+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:34:17.762+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.091 seconds
+[2025-09-11T14:34:47.915+0000] {processor.py:161} INFO - Started process (PID=10746) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:34:47.917+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:34:47.918+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:34:47.918+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:34:47.938+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:34:47.937+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:34:47.939+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:34:47.967+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.063 seconds
+[2025-09-11T14:35:18.365+0000] {processor.py:161} INFO - Started process (PID=10809) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:35:18.367+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:35:18.379+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:35:18.378+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:35:18.408+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:35:18.407+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:35:18.414+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:35:18.487+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.144 seconds
+[2025-09-11T14:44:33.842+0000] {processor.py:161} INFO - Started process (PID=10878) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:44:33.880+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:44:33.883+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:44:33.882+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:44:33.979+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:44:33.978+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:44:34.004+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:44:38.278+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 4.460 seconds
+[2025-09-11T14:45:10.276+0000] {processor.py:161} INFO - Started process (PID=10941) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:45:10.280+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:45:10.283+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:45:10.282+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:45:10.305+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:45:10.305+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:45:10.307+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:45:10.326+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.060 seconds
+[2025-09-11T14:45:40.890+0000] {processor.py:161} INFO - Started process (PID=11004) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:45:40.892+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:45:40.894+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:45:40.894+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:45:40.917+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:45:40.917+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:45:40.919+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:45:40.937+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.057 seconds
+[2025-09-11T14:46:11.724+0000] {processor.py:161} INFO - Started process (PID=11067) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:46:11.726+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:46:11.729+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:46:11.728+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:46:11.764+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:46:11.764+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:46:11.767+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:46:11.784+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.068 seconds
+[2025-09-11T14:46:41.925+0000] {processor.py:161} INFO - Started process (PID=11130) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:46:41.928+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:46:41.929+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:46:41.929+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:46:41.948+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:46:41.948+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:46:41.950+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:46:41.972+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.060 seconds
+[2025-09-11T14:47:12.399+0000] {processor.py:161} INFO - Started process (PID=11193) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:47:12.400+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:47:12.402+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:47:12.401+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:47:12.420+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:47:12.419+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:47:12.422+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:47:12.444+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.055 seconds
+[2025-09-11T14:47:42.860+0000] {processor.py:161} INFO - Started process (PID=11256) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:47:42.862+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:47:42.863+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:47:42.863+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:47:42.877+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:47:42.877+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:47:42.878+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:47:42.897+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.046 seconds
+[2025-09-11T14:48:13.197+0000] {processor.py:161} INFO - Started process (PID=11320) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:48:13.200+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:48:13.202+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:48:13.201+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:48:13.229+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:48:13.228+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:48:13.232+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:48:13.259+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.083 seconds
+[2025-09-11T14:48:43.628+0000] {processor.py:161} INFO - Started process (PID=11382) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:48:43.631+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:48:43.637+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:48:43.634+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:48:43.688+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:48:43.688+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:48:43.692+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:48:43.728+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.124 seconds
+[2025-09-11T14:49:15.170+0000] {processor.py:161} INFO - Started process (PID=11445) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:49:15.172+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:49:15.173+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:49:15.173+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:49:15.188+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:49:15.188+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:49:15.191+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:49:15.210+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.048 seconds
+[2025-09-11T14:49:45.771+0000] {processor.py:161} INFO - Started process (PID=11507) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:49:45.773+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:49:45.774+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:49:45.774+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:49:45.791+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:49:45.790+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:49:45.792+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:49:45.815+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.053 seconds
+[2025-09-11T14:50:16.238+0000] {processor.py:161} INFO - Started process (PID=11568) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:50:16.240+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:50:16.241+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:50:16.241+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:50:16.262+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:50:16.261+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:50:16.264+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:50:16.290+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.064 seconds
+[2025-09-11T14:50:46.513+0000] {processor.py:161} INFO - Started process (PID=11625) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:50:46.515+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:50:46.517+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:50:46.516+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:50:46.544+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:50:46.543+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:50:46.545+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:50:46.567+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.063 seconds
+[2025-09-11T14:55:56.760+0000] {processor.py:161} INFO - Started process (PID=11669) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:55:56.763+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:55:56.765+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:55:56.765+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:55:56.789+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:55:56.788+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:55:56.791+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:55:56.821+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.082 seconds
+[2025-09-11T14:56:27.050+0000] {processor.py:161} INFO - Started process (PID=11731) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:56:27.051+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:56:27.053+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:56:27.052+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:56:27.065+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:56:27.065+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:56:27.066+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:56:27.086+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.045 seconds
+[2025-09-11T14:56:57.452+0000] {processor.py:161} INFO - Started process (PID=11792) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:56:57.455+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:56:57.456+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:56:57.456+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:56:57.472+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:56:57.471+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:56:57.473+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:56:57.491+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.049 seconds
+[2025-09-11T14:57:28.075+0000] {processor.py:161} INFO - Started process (PID=11856) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:57:28.076+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:57:28.078+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:57:28.077+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:57:28.101+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:57:28.101+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:57:28.103+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:57:28.119+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.053 seconds
+[2025-09-11T14:57:58.302+0000] {processor.py:161} INFO - Started process (PID=11919) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:57:58.303+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:57:58.304+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:57:58.304+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:57:58.328+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:57:58.327+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:57:58.330+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:57:58.360+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.067 seconds
+[2025-09-11T14:58:28.742+0000] {processor.py:161} INFO - Started process (PID=11982) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:58:28.743+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T14:58:28.745+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:58:28.744+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:58:28.764+0000] {logging_mixin.py:188} INFO - [2025-09-11T14:58:28.763+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T14:58:28.765+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T14:58:28.795+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.064 seconds
+[2025-09-11T18:02:13.696+0000] {processor.py:161} INFO - Started process (PID=12050) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:02:13.754+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T18:02:13.757+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:02:13.756+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:02:13.776+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:02:13.776+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T18:02:13.778+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:02:13.811+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.126 seconds
+[2025-09-11T18:02:43.914+0000] {processor.py:161} INFO - Started process (PID=12113) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:02:43.916+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T18:02:43.918+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:02:43.918+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:02:43.936+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:02:43.936+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T18:02:43.938+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:02:43.958+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.056 seconds
+[2025-09-11T18:03:14.300+0000] {processor.py:161} INFO - Started process (PID=12177) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:03:14.302+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T18:03:14.305+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:03:14.304+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:03:14.324+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:03:14.323+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T18:03:14.326+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:03:14.357+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.068 seconds
+[2025-09-11T18:03:44.631+0000] {processor.py:161} INFO - Started process (PID=12240) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:03:44.632+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T18:03:44.633+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:03:44.633+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:03:44.652+0000] {logging_mixin.py:188} INFO - [2025-09-11T18:03:44.651+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T18:03:44.654+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T18:03:44.684+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.060 seconds
+[2025-09-11T21:00:42.322+0000] {processor.py:161} INFO - Started process (PID=12268) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:00:42.351+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T21:00:42.352+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:00:42.352+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:00:42.365+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:00:42.364+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T21:00:42.369+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:00:42.400+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.089 seconds
+[2025-09-11T21:01:12.602+0000] {processor.py:161} INFO - Started process (PID=12331) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:01:12.603+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T21:01:12.605+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:01:12.604+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:01:12.620+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:01:12.620+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T21:01:12.621+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:01:12.643+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.052 seconds
+[2025-09-11T21:01:42.863+0000] {processor.py:161} INFO - Started process (PID=12390) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:01:42.865+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T21:01:42.867+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:01:42.866+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:01:42.887+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:01:42.886+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T21:01:42.888+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:01:42.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.057 seconds
+[2025-09-11T21:02:13.371+0000] {processor.py:161} INFO - Started process (PID=12450) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:02:13.372+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T21:02:13.373+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:02:13.373+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:02:13.403+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:02:13.402+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T21:02:13.408+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:02:13.433+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.072 seconds
+[2025-09-11T21:02:43.784+0000] {processor.py:161} INFO - Started process (PID=12508) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:02:43.785+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T21:02:43.787+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:02:43.786+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:02:43.800+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:02:43.799+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T21:02:43.801+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:02:43.817+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.041 seconds
+[2025-09-11T21:03:14.468+0000] {processor.py:161} INFO - Started process (PID=12571) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:03:14.469+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T21:03:14.471+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:03:14.470+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:03:14.490+0000] {logging_mixin.py:188} INFO - [2025-09-11T21:03:14.490+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T21:03:14.493+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T21:03:14.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.062 seconds
+[2025-09-11T23:24:27.267+0000] {processor.py:161} INFO - Started process (PID=12639) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:24:27.276+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T23:24:27.278+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:24:27.278+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:24:27.298+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:24:27.298+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T23:24:27.300+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:24:27.343+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.096 seconds
+[2025-09-11T23:24:58.223+0000] {processor.py:161} INFO - Started process (PID=12702) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:24:58.225+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T23:24:58.226+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:24:58.226+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:24:58.238+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:24:58.237+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T23:24:58.239+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:24:58.255+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.041 seconds
+[2025-09-11T23:25:28.415+0000] {processor.py:161} INFO - Started process (PID=12765) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:25:28.416+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T23:25:28.417+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:25:28.417+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:25:28.430+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:25:28.430+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T23:25:28.431+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:25:28.445+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.036 seconds
+[2025-09-11T23:25:58.983+0000] {processor.py:161} INFO - Started process (PID=12828) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:25:58.985+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T23:25:58.986+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:25:58.986+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:25:58.997+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:25:58.997+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T23:25:58.998+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:25:59.015+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.041 seconds
+[2025-09-11T23:26:29.336+0000] {processor.py:161} INFO - Started process (PID=12891) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:26:29.338+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T23:26:29.341+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:26:29.340+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:26:29.362+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:26:29.361+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T23:26:29.363+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:26:29.379+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.055 seconds
+[2025-09-11T23:26:59.690+0000] {processor.py:161} INFO - Started process (PID=12954) to work on /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:26:59.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/.venv/Scripts/pip-3.12.exe for tasks to queue
+[2025-09-11T23:26:59.693+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:26:59.692+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:26:59.705+0000] {logging_mixin.py:188} INFO - [2025-09-11T23:26:59.704+0000] {dagbag.py:398} INFO - File /opt/airflow/dags/.venv/Scripts/pip-3.12.exe:__main__.py assumed to contain no DAGs. Skipping.
+[2025-09-11T23:26:59.706+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/.venv/Scripts/pip-3.12.exe
+[2025-09-11T23:26:59.723+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/.venv/Scripts/pip-3.12.exe took 0.040 seconds
